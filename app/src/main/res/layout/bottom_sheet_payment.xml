@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvPayCash"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/pay_nal"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:clickable="true"
+        android:background="@drawable/edittext_background" />
+
+    <TextView
+        android:id="@+id/tvPayCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/pay_non_nal"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:clickable="true"
+        android:background="@drawable/edittext_background"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
